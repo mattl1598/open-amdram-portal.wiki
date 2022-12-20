@@ -12,4 +12,5 @@ Authors are users who have been given the ability to create and publish content 
 
 Admins are users who have been given full control over the website. In addition to being able to create and manage content, admins can also control general site settings, update the past shows archive, and add/manage users. Admins have the highest level of access and privileges on the website, and are responsible for maintaining and managing the site.
 
+
 **TL;DR:** members are mostly read-only users, with the exception of members who are assigned the Director or Producer role for a specific show. Authors have the ability to write and publish blog posts, and admins have full control over the website and its settings.
