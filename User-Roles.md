@@ -4,11 +4,11 @@ TL;DR: members are mostly read-only users, with the exception of members who are
 
 ## Member
 
-Members are users who have registered for an account on the website. These users have access to certain features and content on the website, but are mostly read-only. This means that members are able to view and read content on the website, but may not have the ability to create or edit content. However, members who are assigned the Director or Producer role for a specific show may have the ability to write posts and upload files for that specific show.
+Members are users who have registered for an account on the website. These users have access to certain features and content on the website, but are mostly read-only. This means that members are able to view and read content on the website, but may not have the ability to create or edit content. However, members who are assigned the Director or Producer role for a specific show have the ability to write posts and upload files for that specific show.
 
 ## Author
 
-Authors are users who have been given the ability to create and publish content on the website. These users have the ability to write and publish blog posts, but may not have permission to create other types of content or edit existing content.
+Authors are users who have been given the ability to create and publish content on the website. These users have the ability to write and publish blog posts, but may not have permission to create other types of content or edit others existing content.
 
 ## Admin
 
