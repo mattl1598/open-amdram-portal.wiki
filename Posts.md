@@ -1,0 +1,42 @@
+# Who Can Create Posts
+
+As a general rule, Member-level users have no access to create posts in any form.
+The exception to this rule is for Member-level users who have been given either the Director or Producer role for a show. These users are able to create either of the 3 post types listed below but only for the shows with which they have that role.
+
+# Creating a Post
+
+1. Login to the portal using an account with adequate permissions. This could be an author, admin, or member with the Director or Producer role for the show you want to create a post for.
+
+1. Choose the show for which the post should be assigned to. You can do this by selecting the show from the dropdown menu or by navigating to the show's page.
+
+1. Press the "Create New Post" button, which can usually be found under the "Manage Show" heading.
+
+1. Give the post a title. This will be the title that is displayed on the website.
+
+1. Select the correct post type from the following options:
+
+    - Public Posts: Visible to anyone who visits the website.
+    - Private Posts: Only visible to authenticated users who have logged in to the website.
+    - Auditions Posts: Visible to anyone who visits the website and to authenticated users in the dashboard. These posts are specifically related to auditions or casting calls.
+
+1. Write the post content using Markdown styling. Markdown is a simple way to format text and add formatting, such as bold or italic text, lists, and links.
+
+1. Click submit to publish the post. It should now be visible on the website for the appropriate audience (e.g. public, private, auditions).
+
+# Types of Posts
+
+When creating a new post, there are 3 types that can be created; Public, Private, and Auditions.
+
+## Public Posts
+
+Public posts are visible to anyone who visits the website. These posts are typically featured on the homepage of the website, and can be accessed by anyone without the need to log in or create an account. Public posts may include news articles, blog posts, or other types of content that the website wants to share with a wide audience.
+
+## Private Posts
+
+Private posts are only visible to authenticated users who have logged in to the website. These posts are not accessible to the general public, and are typically only visible in the dashboard of the website. Private posts may include personal or sensitive information, or content that is only relevant to a specific group of users.
+
+## Auditions Posts
+
+Auditions posts are a type of content that is specifically related to auditions or casting calls. These posts can be accessed by anyone who visits the website, and are typically featured on the website's auditions page. In addition to being visible on the auditions page, auditions posts may also be visible in the dashboard for authenticated users. This allows users who are interested in auditioning for a particular role to easily access and review the details of the audition.
+
+**TL;DR:** public posts are visible to anyone who visits the website, private posts are only accessible to authenticated users, and auditions posts are visible to both the general public and authenticated users.
