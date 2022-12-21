@@ -1,4 +1,4 @@
-## Admin Tools Overview
+## Overview
 
 The admin tools are a set of features on the website that allow users with the Admin role to manage and maintain the website. These tools can be accessed by clicking on a link or button labeled "Admin Tools," "Management," or something similar. This link can usually be found in the top menu or footer of the website.
 
