@@ -1,6 +1,8 @@
 ## Open AmDram Portal Wiki
 
 ### [Home](wiki/Home)
+  - [FAQ](wiki/Home#faq)
+  - [Future Additions](wiki/Home#future-additions)
 
 ### [Blog](wiki/Blog)
   - [About the Blog](wiki/Blog#about-the-blog)
