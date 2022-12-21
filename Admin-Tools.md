@@ -36,7 +36,7 @@ The Update Photos page is a feature of the website that allows Admin users to se
 
 By linking a Google Photos album to a past show in the archive, users can easily display photos of that show on the website. This can be useful for adding visual content to the show page and giving users a sense of what the show looked like.
 
-1. To update the photos for a show, users can follow these steps:
+To update the photos for a show, users can follow these steps:
 
 1. Click on the "Update Photos" link or button to go to the Update Photos page.
 
