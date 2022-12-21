@@ -63,4 +63,20 @@ Overall, the Add New Members page is a useful tool for users to add new members 
 This tool allows users to invite new users to the website and manage user permissions. This can be useful for controlling who has access to different areas of the website and what actions they can perform.
 
 ## Admin Settings 
-This can include options like the site name, whether tickets sales are enabled, the link to the tickets store, the tickets hero image, social media links, the content for the About Us page, and the Google Maps directions URL. The exact names of these settings may vary, but they will generally include similar options for customizing and managing the website.
+The Admin Settings page is a feature of the website that allows users to access settings related to the entire website. This tool can be accessed by clicking on a link labelled "Admin Settings". This link can be found in the admin tools section of the website.
+
+The Admin Settings page typically includes a variety of options for customizing and managing the website. Some of the settings that may be available include:
+
+* Site name: This setting allows users to change the name of the website. This can be useful for branding purposes or to reflect any changes to the name of the theatre group.
+
+* Tickets sales enabled: This setting allows users to enable or disable ticket sales on the website. This can be useful for controlling when tickets are available for purchase.
+
+* Tickets store link: This setting allows users to specify the link to the tickets store. This can be useful for directing users to the correct place to purchase tickets.
+
+* Tickets hero image: This setting allows users to specify the hero image that is displayed on the sites homepage. This can be a visual representation of the theatre group or a specific show.
+
+* Social media links: This setting allows users to specify links to the theatre group's social media accounts. This can be useful for directing users to the group's social media presence. These are entered as a comma-separated list of URLs which the site will intelligently parse and build a sidebar widget with appropriately styled buttons to take users of the public side of the site to the various social media pages of the theatre group. 
+
+* About Us page content: This setting allows users to specify the content for the About Us page on the website. This can be useful for providing information about the theatre group and its history.
+
+* Google Maps URL: This setting allows users to specify a URL for an embedded Google Maps widget with directions to the theatre group's location. This can be useful for directing users to the theatre.
