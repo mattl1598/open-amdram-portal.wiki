@@ -27,9 +27,9 @@ In addition to uploading photos, the Manage Media page also generates the link n
 Overall, the Manage Media page is a useful tool for users to add and delete photos on the website. By using this page, they can keep the website up-to-date with fresh images and add visual content to different pages of the website.
 
 ## Manage Shows
-The Manage Shows page is a feature of the website that allows users to update details about past shows in the archive. This tool can be accessed by clicking on a link or button labeled "Manage Shows," "Shows," or something similar. This link can usually be found in the admin tools section of the website.
+The Manage Shows page is a feature of the website that allows users to update details about past shows in the archive. This tool can be accessed by clicking on the link labelled "Manage Shows". This link can usually be found in the admin tools section of the website.
 
-The Manage Shows page allows users to update information about past shows, including details such as the title, subtitle, last performance date, and more. For a full list of the details that are stored for past shows and a guide on how to update them, please see the "Past Shows Archive" documentation page.
+The Manage Shows page allows users to update information about past shows, including details such as the title, subtitle, last performance date, and more. For a full list of the details that are stored for past shows and a guide on how to update them, please see the ["Past Shows"](Past-Shows) documentation page.
 
 ## Update Photos
 This tool allows users to set or update the Google Photos album linked to a past show in the archive. This can be useful for displaying photos of a past show on the website.
