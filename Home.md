@@ -1,6 +1,8 @@
 Welcome to the open-amdram-portal wiki!
 
-Here you can find some information about core functionality of the platform.
+Here in the wiki, you can find some detailed information about core functionality of the platform as well as guides on how to use some its features.
+
+To see an overview of the project and a brief list of it's features, see [README.md](README.md)
 
 If you can't find the answers you're looking for, please fill out the form in your instances Members portal (click the link for "Feedback Form"), [create an issue ticket](https://github.com/mattl1598/open-amdram-portal/issues/new) with either the "question" or "documentation" label or drop me a message if you have me as a contact.
 
