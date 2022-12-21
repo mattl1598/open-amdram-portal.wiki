@@ -35,6 +35,6 @@ The exception to this rule is for Member-level users who have been given either 
     - Private Posts: Only visible to authenticated users who have logged in to the website.
     - Auditions Posts: Visible to anyone who visits the website and to authenticated users in the dashboard. These posts are specifically related to auditions or casting calls.
 
-1. Write the post content using Markdown styling. Markdown is a simple way to format text and add formatting, such as bold or italic text, lists, and links. [A More Detailed Guide to Markdown](https://www.markdownguide.org/cheat-sheet/)
+1. Write the post content using Markdown styling. Markdown is a simple way to format text and add formatting, such as bold or italic text, lists, and links. [See this Detailed Guide to Markdown for more](https://www.markdownguide.org/cheat-sheet/)
 
 1. Click submit to publish the post. It should now be visible on the website for the appropriate audience (e.g. public, private, auditions).
