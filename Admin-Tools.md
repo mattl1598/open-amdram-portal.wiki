@@ -32,10 +32,32 @@ The Manage Shows page is a feature of the website that allows users to update de
 The Manage Shows page allows users to update information about past shows, including details such as the title, subtitle, last performance date, and more. For a full list of the details that are stored for past shows and a guide on how to update them, please see the ["Past Shows"](Past-Shows) documentation page.
 
 ## Update Photos
-This tool allows users to set or update the Google Photos album linked to a past show in the archive. This can be useful for displaying photos of a past show on the website.
+The Update Photos page is a feature of the website that allows Admin users to set or update the Google Photos album linked to a past show in the archive. This tool can be accessed by clicking on the link labelled "Update Photos". This link can usually be found in the admin tools section of the website.
+
+By linking a Google Photos album to a past show in the archive, users can easily display photos of that show on the website. This can be useful for adding visual content to the show page and giving users a sense of what the show looked like.
+
+1. To update the photos for a show, users can follow these steps:
+
+1. Click on the "Update Photos" link or button to go to the Update Photos page.
+
+1. If prompted, log into Google Photos with the account that has access to the photo album.
+
+1. From the drop-down list, select the show that you want to update the photos for.
+
+1. From the other drop-down list, select the corresponding photo album in Google Photos.
+
+1. Wait for the sync process to finish. A confirmation message should appear when the process is complete.
+
+Overall, the Update Photos page is a useful tool for users to link a Google Photos album to a past show in the archive. By using this page, they can easily display photos of that show on the website and add visual content to the past show pages.
 
 ## Add New Members 
-This tool allows users to add members to the database for use in the past show archives. This can be useful for keeping track of the cast and crew of past shows.
+The Add New Members page is a feature of the website that allows admin users to add members to the database for use in the past show archives. This tool can be accessed by clicking on the link labelled "Add New Members". This link can usually be found in the admin tools section of the website.
+
+By adding new members to the database, users can keep track of the cast and crew of past shows. This can be useful for accurately listing the people who were involved in a particular show and ensuring that they are properly credited.
+
+To add a new member to the database, users can use a form on the Add New Members page. The form typically includes fields for the person's first name and last name. To add the person to the database, users can simply type in their first and last name and click the submit button.
+
+Overall, the Add New Members page is a useful tool for users to add new members to the database and keep track of the cast and crew of past shows. By using this page, they can ensure that the database is accurate and up-to-date.
 
 ## Manage Users 
 This tool allows users to invite new users to the website and manage user permissions. This can be useful for controlling who has access to different areas of the website and what actions they can perform.
