@@ -6,6 +6,8 @@ When creating a new post, there are 3 types that can be created; Public, Private
 
 Public posts are visible to anyone who visits the website. These posts are typically featured on the homepage of the website, and can be accessed by anyone without the need to log in or create an account. Public posts may include news articles, blog posts, or other types of content that the website wants to share with a wide audience.
 
+> Note: There is specific logic used to decide what post will be displayed on the homepage. The homepage will display the most recently written Public or Auditions post for the show that is set to be performed next. Once a show has finished, the site will automatically switch over to display posts for the new next show.
+
 ### Private Posts
 
 Private posts are only visible to authenticated users who have logged in to the website. These posts are not accessible to the general public, and are typically only visible in the dashboard of the website. Private posts may include personal or sensitive information, or content that is only relevant to a specific group of users.
@@ -13,6 +15,8 @@ Private posts are only visible to authenticated users who have logged in to the 
 ### Auditions Posts
 
 Auditions posts are a type of content that is specifically related to auditions or casting calls. These posts can be accessed by anyone who visits the website, and are typically featured on the website's auditions page. In addition to being visible on the auditions page, auditions posts may also be visible in the dashboard for authenticated users. This allows users who are interested in auditioning for a particular role to easily access and review the details of the audition.
+
+> Note: There is specific logic used to decide what post will be displayed on the auditions page. The homepage will display the most recently written Auditions post for the show that is set to be performed next. Once a show has finished, the site will automatically switch over to display posts for the new next show.
 
 ## Who Can Create Posts
 
@@ -23,7 +27,7 @@ The exception to this rule is for Member-level users who have been given either 
 
 1. Login to the portal using an account with adequate permissions. This could be an author, admin, or member with the Director or Producer role for the show you want to create a post for.
 
-1. Choose the show for which the post should be assigned to. You can do this by selecting the show from the dropdown menu or by navigating to the show's page.
+1. Click on the page for the show you wish to write a post for. This can be found under the Shows subheading in the navigation menu on the left (on desktop) or on the Shows page accessed via the hamburger menu (on mobile)
 
 1. Press the "Create New Post" button, which can usually be found under the "Manage Show" heading.
 
@@ -37,4 +41,4 @@ The exception to this rule is for Member-level users who have been given either 
 
 1. Write the post content using Markdown styling. Markdown is a simple way to format text and add formatting, such as bold or italic text, lists, and links. [See this Detailed Guide to Markdown for more](https://www.markdownguide.org/cheat-sheet/)
 
-1. Click submit to publish the post. It should now be visible on the website for the appropriate audience (e.g. public, private, auditions).
+1. Click submit to publish the post. It should now be visible on the website on the appropriate page (subject to certain conditions, see the notes above).
