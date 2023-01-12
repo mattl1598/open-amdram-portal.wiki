@@ -1,12 +1,12 @@
 ## Open AmDram Portal Wiki
 
-### [Home](wiki/Home)
-  - [FAQ](wiki/Home#faq)
-  - [Future Additions](wiki/Home#future-additions)
+### [Home](Home)
+  - [FAQ](Home#faq)
+  - [Future Additions](Home#future-additions)
 
 ### [Blog](wiki/Blog)
-  - [About the Blog](wiki/Blog#about-the-blog)
-  - [Writing and Managing Blogposts](wiki/Blog#writing-and-managing-blogposts)
+  - [About the Blog](Blog#about-the-blog)
+  - [Writing and Managing Blogposts](Blog#writing-and-managing-blogposts)
 
 ### [Past Shows](wiki/Past-Shows)
   - [About The Past Shows Archive](wiki/Past-Shows#about-the-past-shows-archive)
