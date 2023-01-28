@@ -40,6 +40,7 @@ The exception to this rule is for Member-level users who have been given either 
     - Auditions Posts: Visible to anyone who visits the website and to authenticated users in the dashboard. These posts are specifically related to auditions or casting calls.
 
 1. Write the post content using Markdown styling. Markdown is a simple way to format text and add formatting, such as bold or italic text, lists, and links. [See this Detailed Guide to Markdown for more](https://www.markdownguide.org/cheat-sheet/)
-Should you wish to include a photo in your post content, you can simply drag and drop the image from the list at the side of the screen into the textbox and the correct image link will be inserted into your text. If the photo you wish to add is not already in the list, you can use the file selector above the list to upload a new photo. 
+
+    Should you wish to include a photo in your post content, you can simply drag and drop the image from the list at the side of the screen into the textbox and the correct image link will be inserted into your text. If the photo you wish to add is not already in the list, you can use the file selector above the list to upload a new photo. 
 
 1. Click submit to publish the post. It should now be visible on the website on the appropriate page (subject to certain conditions, see the notes above).
