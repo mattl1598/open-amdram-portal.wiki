@@ -16,7 +16,9 @@ Private posts are only visible to authenticated users who have logged in to the 
 
 Auditions posts are a type of content that is specifically related to auditions or casting calls. These posts can be accessed by anyone who visits the website, and are typically featured on the website's auditions page. In addition to being visible on the auditions page, auditions posts may also be visible in the dashboard for authenticated users. This allows users who are interested in auditioning for a particular role to easily access and review the details of the audition.
 
-> Note: There is specific logic used to decide what post will be displayed on the auditions page. The homepage will display the most recently written Auditions post for the show that is set to be performed next. Once a show has finished, the site will automatically switch over to display posts for the new next show.
+Files can also be linked to auditions posts using the post creation form which show underneath the main post content when it is displayed on the homepage or auditions page.
+
+> Note: There is specific logic used to decide what post will be displayed on the auditions page. The homepage will display the most recently written  Public or Auditions post for the show that is set to be performed next. Once a show has finished, the site will automatically switch over to display posts for the new next show.
 
 ## Who Can Create Posts
 
@@ -42,5 +44,7 @@ The exception to this rule is for Member-level users who have been given either 
 1. Write the post content using Markdown styling. Markdown is a simple way to format text and add formatting, such as bold or italic text, lists, and links. [See this Detailed Guide to Markdown for more](https://www.markdownguide.org/cheat-sheet/)
 
     Should you wish to include a photo in your post content, you can simply drag and drop the image from the list at the side of the screen into the textbox and the correct image link will be inserted into your text. If the photo you wish to add is not already in the list, you can use the file selector above the list to upload a new photo. 
+
+1. Should you wish to attach any files to a post (only works for `Auditions` posts), use the small `Link Files` section at the bottom of the form. Using this section, you can directly upload each file you wish to attach or , if you have already uploaded the files to your show, you can select those from the dropdown and they will be attached too.
 
 1. Click submit to publish the post. It should now be visible on the website on the appropriate page (subject to certain conditions, see the notes above).
