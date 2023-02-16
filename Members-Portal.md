@@ -14,6 +14,7 @@ If this is the first time you have logged in, you may be required to change your
 
 If your login credentials are correct and you have successfully logged in, you will be redirected to the members-only area of the website. From here, you will have access to the content and features that are available to members.
 
+If your login credentials are incorrect, you will stay on the login form and be shown a message saying that your email or password was wrong.
 
 ## Dashboard
 
